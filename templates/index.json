@@ -1,0 +1,294 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_2_NRLVdk": {
+      "type": "image-with-text-2",
+      "name": "Image with text overlay",
+      "settings": {
+        "color_scheme": "",
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": false,
+        "image": "shopify://shop_images/Turquoise_Blue_Shoes_Realistic_Product_Promotion_Banner_1.png",
+        "image_link": "",
+        "parallax": false,
+        "parallax_direction": "vertical",
+        "content_in_container": false,
+        "content_position": "left middle",
+        "text_alignment": "left",
+        "text_size": "medium",
+        "text_color": "white",
+        "title": "Image with text overlay",
+        "subtitle": "",
+        "text": "<p>Use overlay text to give your customers insight into your brand. Select imagery and text that relates to your style and story.</p>",
+        "button_label": "Shop now",
+        "button_link": "",
+        "button_style": "m-button--white",
+        "button_size": "",
+        "text_alignment_mobile": "center",
+        "use_content_above": false,
+        "custom_class": "liquid-drip-masked-section",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": false,
+        "enable_preload_image": false
+      }
+    },
+    "image_with_text_kX9k8X": {
+      "type": "image-with-text",
+      "custom_css": [],
+      "name": "Image with text",
+      "settings": {
+        "heading": "",
+        "heading_size": "h3",
+        "subheading": "",
+        "container": "container-fluid",
+        "color_scheme": "badge-sale",
+        "item_gap": 100,
+        "item_gap_mobile": 30,
+        "layout": "left",
+        "image_column_size": "6",
+        "image_overlap": false,
+        "show_image_reverse": false,
+        "hover_effect": false,
+        "image_animation": "none",
+        "image": "shopify://shop_images/Ovolite_img_02.png",
+        "link": "",
+        "link_2": "",
+        "second_image_offset_top": 10,
+        "title": "<h1 class=\"hero-heading\">\n  <span>We </span><span>bring</span> <span>low </span><span>fat,</span> <span>preservative-free</span>,<span> antibiotic-free protein</span>, <span>conveniently</span><span> to </span><span>your</span><span> lives!</span>\n</h1>",
+        "sub_title": "",
+        "text": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+        "text_size": "medium",
+        "content_alignment": "left",
+        "button_label": "Shop Collection",
+        "button_link": "",
+        "button_style": "m-button--link",
+        "button_size": "",
+        "padding_top": 100,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "liquid_drip_divider_YYNE8t": {
+      "type": "liquid-drip-divider",
+      "name": "Liquid Drip Divider",
+      "settings": {
+        "mask_image_above": false,
+        "top_color": "#1b45c7",
+        "bottom_color": "#ffffff",
+        "drip_height": 100,
+        "wave_style": "dramatic"
+      }
+    },
+    "new_featured_product_ijtU9i": {
+      "type": "new-featured-product",
+      "blocks": {
+        "title_gkGqtf": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_BGE7jh": {
+          "type": "price",
+          "settings": {
+            "show_saving": false,
+            "sale_badge_type": "percentage"
+          }
+        },
+        "variant_picker_FLVnEB": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "buy_buttons_wehRDA": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_atc_button": true,
+            "show_dynamic_checkout": true
+          }
+        }
+      },
+      "block_order": [
+        "title_gkGqtf",
+        "price_BGE7jh",
+        "variant_picker_FLVnEB",
+        "buy_buttons_wehRDA"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "container": "container",
+        "color_scheme": "",
+        "featured_product": "egg-whites-ovolite-best-egg-whites-hyderabad",
+        "enable_variant_group_images": false,
+        "column_gap": 100,
+        "column_gap_mobile": 30,
+        "image_placement": "left",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "scroll_cards_GUDwiE": {
+      "type": "scroll-cards",
+      "blocks": {
+        "card_wcCT7L": {
+          "type": "card",
+          "settings": {
+            "icon": "shopify://shop_images/5.png",
+            "title": "MORECAFFEINE",
+            "text": "<p>85mg of caffeine per serving,<br/>equal to a cappuccino.<br/>Your daily energy boost.</p>"
+          }
+        },
+        "card_iMtLct": {
+          "type": "card",
+          "settings": {
+            "title": "MORE\nCAFFEINE",
+            "text": "<p>85mg of caffeine per serving,<br/>equal to a cappuccino.<br/>Your daily energy boost.</p>"
+          }
+        },
+        "card_XNeKdD": {
+          "type": "card",
+          "settings": {
+            "title": "MORE\nCAFFEINE",
+            "text": "<p>85mg of caffeine per serving,<br/>equal to a cappuccino.<br/>Your daily energy boost.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card_wcCT7L",
+        "card_iMtLct",
+        "card_XNeKdD"
+      ],
+      "name": "Scroll Cards",
+      "settings": {
+        "bg_color": "#ecf1ff",
+        "heading_text": "WHAT MAKES US SPECIAL",
+        "heading_color": "#0b0b0b",
+        "heading_opacity": 0.1,
+        "card_bg": "#1b45c7",
+        "card_radius": 12,
+        "card_width": 530,
+        "card_gap": 48,
+        "section_padding_y": 200,
+        "enable_animation": true
+      }
+    },
+    "testimonials_aGFqdw": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_FtrAMV": {
+          "type": "testimonial",
+          "settings": {
+            "title": "Love it so much",
+            "description": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+            "footer": "<p>Dean D. US</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        },
+        "testimonial_JLXYEn": {
+          "type": "testimonial",
+          "settings": {
+            "title": "Love it so much",
+            "description": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+            "footer": "<p>Dean D. US</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        },
+        "testimonial_DzdyDn": {
+          "type": "testimonial",
+          "settings": {
+            "title": "Love it so much",
+            "description": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+            "footer": "<p>Dean D. US</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        },
+        "testimonial_RNeFmw": {
+          "type": "testimonial",
+          "settings": {
+            "title": "Love it so much",
+            "description": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+            "footer": "<p>Dean D. US</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        },
+        "testimonial_wmRNG9": {
+          "type": "testimonial",
+          "settings": {
+            "title": "Love it so much",
+            "description": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+            "footer": "<p>Dean D. US</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        },
+        "testimonial_tpVTyz": {
+          "type": "testimonial",
+          "settings": {
+            "title": "Love it so much",
+            "description": "<p>\"Short dress in a printed viscose weave with a round neckline, opening with a button at the back of the Seams with small frill trims at the waist and on the sleeves and skirt. Unlined.\"</p>",
+            "footer": "<p>Dean D. US</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_FtrAMV",
+        "testimonial_JLXYEn",
+        "testimonial_DzdyDn",
+        "testimonial_RNeFmw",
+        "testimonial_wmRNG9",
+        "testimonial_tpVTyz"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "heading": "What People Are Saying",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "w-full",
+        "color_scheme": "",
+        "design": "testimonials-1",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": false,
+        "show_pagination": true,
+        "star_color": "#000000",
+        "item_color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_2_NRLVdk",
+    "image_with_text_kX9k8X",
+    "liquid_drip_divider_YYNE8t",
+    "new_featured_product_ijtU9i",
+    "scroll_cards_GUDwiE",
+    "testimonials_aGFqdw"
+  ]
+}
